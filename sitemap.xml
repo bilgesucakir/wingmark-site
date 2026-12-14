@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://wingmarkapp.com/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wingmarkapp.com/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://wingmarkapp.com/index-tr"/>
+  </url>
+  <url>
+    <loc>https://wingmarkapp.com/index-tr</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wingmarkapp.com/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://wingmarkapp.com/index-tr"/>
+  </url>
+  <url>
+    <loc>https://wingmarkapp.com/privacy</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wingmarkapp.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://wingmarkapp.com/privacy-tr"/>
+  </url>
+  <url>
+    <loc>https://wingmarkapp.com/privacy-tr</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wingmarkapp.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://wingmarkapp.com/privacy-tr"/>
+  </url>
+  <url>
+    <loc>https://wingmarkapp.com/support</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wingmarkapp.com/support"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://wingmarkapp.com/support-tr"/>
+  </url>
+  <url>
+    <loc>https://wingmarkapp.com/support-tr</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wingmarkapp.com/support"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://wingmarkapp.com/support-tr"/>
+  </url>
+  <url>
+    <loc>https://wingmarkapp.com/accessibility</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wingmarkapp.com/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://wingmarkapp.com/accessibility-tr"/>
+  </url>
+  <url>
+    <loc>https://wingmarkapp.com/accessibility-tr</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wingmarkapp.com/accessibility"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://wingmarkapp.com/accessibility-tr"/>
+  </url>
+</urlset>
